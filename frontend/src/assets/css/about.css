@@ -1,0 +1,92 @@
+/*HERO ANIMATIONS*/
+
+/* Animation globale au chargement */
+.hero-header {
+  animation: fadeIn 1s ease-out;
+}
+
+/* Titre hero */
+.hero-title {
+  animation: slideUp 1s ease-out;
+}
+
+/* Breadcrumb */
+.hero-breadcrumb {
+  animation: fadeIn 1.5s ease-out;
+}
+
+/*KEYFRAMES ANIMATIONS*/
+
+/* Fade in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Slide up */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*IMAGE HOVER EFFECT*/
+
+.img-fluid {
+  transition: transform 0.4s ease;
+}
+
+.img-fluid:hover {
+  transform: scale(1.05);
+}
+
+/*SHADOW HOVER EFFECT*/
+
+.shadow {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.shadow:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/*SERVICE CARDS STYLE*/
+
+.service-item {
+  box-shadow: 0 0 45px rgba(0, 0, 0, 0.08);
+  transition: all 0.5s ease;
+}
+
+/* Hover background */
+.service-item:hover {
+  background: #fea116 !important;
+}
+
+/* Text + icon become white on hover */
+.service-item:hover h5,
+.service-item:hover p,
+.service-item:hover i {
+  color: #fff !important;
+}
+
+/* Default icon color */
+.icon-orange {
+  color: #fea116;
+}
+
+/* Icon becomes white on hover */
+.service-item:hover .icon-orange {
+  color: #fff !important;
+}
